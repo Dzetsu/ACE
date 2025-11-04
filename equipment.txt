@@ -1,0 +1,4 @@
+Acer,1,12,12,2012,Laptop,12
+lenovo,2,12,12,2013,Server,100
+acer,3,12,12,2010,Desktop,ATX
+Gigabyte,4,12,12,2012,Laptop,5
